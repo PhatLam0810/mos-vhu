@@ -14,6 +14,17 @@ from .version import VERSION
 MANIFEST_URL = ('https://github.com/PhatLam0810/mos-vhu/'
                 'releases/latest/download/latest.json')
 TIMEOUT = 15
+LOG = os.path.join(os.environ.get('LOCALAPPDATA', tempfile.gettempdir()), 'MOS_VHU', 'update.log')
+
+
+def log(msg: str) -> None:
+    try:
+        os.makedirs(os.path.dirname(LOG), exist_ok=True)
+        import datetime
+        with open(LOG, 'a', encoding='utf-8') as f:
+            f.write(f'{datetime.datetime.now():%Y-%m-%d %H:%M:%S} v{VERSION} {msg}\n')
+    except OSError:
+        pass
 
 
 def parse_version(v: str) -> tuple:
@@ -56,9 +67,11 @@ def check_and_update() -> bool:
         return False
     try:
         m = fetch_manifest()
-    except Exception:
+    except Exception as exc:
         # Khong ra Internet / GitHub bi chan: cho vao, dang nhap se tu bao loi mang.
+        log(f'khong doc duoc manifest: {exc!r}')
         return False
+    log(f"ban moi nhat {m.get('version')}")
     if not is_newer(m.get('version', '0')):
         return False
     return _run_update(m)
@@ -88,6 +101,7 @@ def _run_update(m: dict) -> bool:
                               '/NORESTART', '/CLOSEAPPLICATIONS'],
                              close_fds=True)
         except Exception as exc:  # mat mang giua chung, sai checksum...
+            log(f'cap nhat loi: {exc!r}')
             state['error'] = exc
         root.after(0, root.destroy)
 
