@@ -1,10 +1,13 @@
-# Gan tag dang vX.Y.Z va push -> build bo cai Windows -> phat hanh len repo
-# cong khai mos-vhu-releases. Moi may dang dung app se tu cap nhat khi mo lai.
+# Gan tag dang vX.Y.Z va push -> build bo cai Windows -> phat hanh (Releases)
+# ngay trong repo nay. Moi may dang dung app se tu cap nhat khi mo lai.
 name: Release
 
 on:
   push:
     tags: ['v*.*.*']
+
+permissions:
+  contents: write
 
 jobs:
   build:
@@ -49,15 +52,13 @@ jobs:
         shell: pwsh
         run: |
           $sha = (Get-FileHash dist\MOS_VHU_Setup.exe -Algorithm SHA256).Hash.ToLower()
-          $url = "https://github.com/PhatLam0810/mos-vhu-releases/releases/download/${{ github.ref_name }}/MOS_VHU_Setup.exe"
+          $url = "https://github.com/PhatLam0810/mos-vhu/releases/download/${{ github.ref_name }}/MOS_VHU_Setup.exe"
           @{ version = $env:APP_VERSION; url = $url; sha256 = $sha } | ConvertTo-Json | Set-Content -Encoding utf8 dist\latest.json
           Get-Content dist\latest.json
 
-      - name: Phat hanh len repo cong khai
+      - name: Phat hanh
         uses: softprops/action-gh-release@v2
         with:
-          repository: PhatLam0810/mos-vhu-releases
-          token: ${{ secrets.RELEASES_TOKEN }}
           tag_name: ${{ github.ref_name }}
           name: MOS VHU ${{ github.ref_name }}
           make_latest: true

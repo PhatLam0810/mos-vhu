@@ -1,6 +1,6 @@
 # Cài app MOS VHU lên máy (làm 1 lần mỗi máy)
 
-1. Mở https://github.com/PhatLam0810/mos-vhu-releases/releases/latest và tải **MOS_VHU_Setup.exe**.
+1. Mở https://github.com/PhatLam0810/mos-vhu/releases/latest và tải **MOS_VHU_Setup.exe**.
 2. Nhấp đúp file vừa tải. Windows có thể hiện "Windows protected your PC" vì app chưa có chữ ký số:
    bấm **More info → Run anyway**.
 3. Chọn thư mục cài (mặc định không cần quyền quản trị), giữ tick **Tạo biểu tượng ngoài Desktop**, bấm Install.

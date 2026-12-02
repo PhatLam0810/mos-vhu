@@ -1,7 +1,7 @@
 """Tu cap nhat bat buoc cho ban cai dat (EXE).
 
-Moi lan mo app: doc latest.json tren GitHub Releases (repo cong khai chi chua
-bo cai). Neu co ban moi hon -> tai bo cai, kiem SHA256, chay cai dat im lang
+Moi lan mo app: doc latest.json tren GitHub Releases cua repo
+mos-vhu. Neu co ban moi hon -> tai bo cai, kiem SHA256, chay cai dat im lang
 (giu nguyen thu muc da cai) roi thoat; bo cai tu mo lai app sau khi xong.
 """
 from __future__ import annotations
@@ -11,7 +11,7 @@ from .version import VERSION
 
 # Duong dan "releases/latest/download" khong bi gioi han 60 lan/gio nhu API
 # GitHub, nen 100 may chung 1 IP mo app cung luc van on.
-MANIFEST_URL = ('https://github.com/PhatLam0810/mos-vhu-releases/'
+MANIFEST_URL = ('https://github.com/PhatLam0810/mos-vhu/'
                 'releases/latest/download/latest.json')
 TIMEOUT = 15
 

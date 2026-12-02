@@ -1,8 +1,7 @@
 # Hướng dẫn GitHub cho người sửa code app MOS VHU
 
 > Tài liệu này viết để dán cho ChatGPT/AI hỗ trợ đọc và làm theo từng bước.
-> Repo mã nguồn: `https://github.com/PhatLam0810/mos-vhu` (riêng tư).
-> Repo phát hành: `https://github.com/PhatLam0810/mos-vhu-releases` (công khai, chỉ chứa bộ cài).
+> Repo: `https://github.com/PhatLam0810/mos-vhu` (công khai: mã nguồn + bộ cài ở mục Releases).
 
 ## Nguyên tắc quan trọng
 
@@ -61,7 +60,7 @@ git push origin v15.4.0
 ```
 
 Sau đó mở https://github.com/PhatLam0810/mos-vhu/actions và chờ dòng **Release** có dấu ✓ xanh (khoảng 5–10 phút).
-Xong thì bản mới nằm ở https://github.com/PhatLam0810/mos-vhu-releases/releases/latest.
+Xong thì bản mới nằm ở https://github.com/PhatLam0810/mos-vhu/releases/latest.
 Mỗi máy sẽ tự tải và cài bản mới ở lần mở app kế tiếp.
 
 - Dấu ✗ đỏ: bấm vào để xem lỗi, sửa code, rồi phát hành bằng một số phiên bản **mới hơn** (vd. `v15.4.1`).
