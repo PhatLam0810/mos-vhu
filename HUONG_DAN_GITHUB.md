@@ -1,75 +1,116 @@
 # Hướng dẫn GitHub cho người sửa code app MOS VHU
 
-> Tài liệu này viết để dán cho ChatGPT/AI hỗ trợ đọc và làm theo từng bước.
-> Repo: `https://github.com/PhatLam0810/mos-vhu` (công khai: mã nguồn + bộ cài ở mục Releases).
+> **Gửi ChatGPT / trợ lý AI:** đây là quy trình bắt buộc của dự án. Hãy đọc hết tài liệu, làm đúng
+> thứ tự các bước, và luôn hỏi lại người dùng trước khi làm **Bước 4 (phát hành)**, vì bước đó
+> cập nhật app trên tất cả các máy đã cài.
 
-## Nguyên tắc quan trọng
+- Repo: `https://github.com/PhatLam0810/mos-vhu` (công khai: mã nguồn và bộ cài ở mục Releases)
+- Chủ repo: PhatLam0810. Người sửa code được mời vào với quyền Write.
+- Máy làm việc: Windows, dùng **PowerShell**.
 
-- Push code lên nhánh `main` **không** làm thay đổi 100 máy. Chỉ khi **gắn tag phiên bản** (vd. `v15.4.0`) thì GitHub mới build bộ cài và mọi máy tự cập nhật ở lần mở app kế tiếp. Cập nhật là **bắt buộc**: bản cũ không dùng tiếp được.
-- Số phiên bản phải **luôn tăng** (15.3.0 → 15.3.1 → 15.4.0 …). Máy chỉ cập nhật khi thấy số lớn hơn số đang cài.
-- Không đưa mật khẩu, token hay dữ liệu sinh viên vào repo.
+## Cách dự án hoạt động (đọc trước)
 
-## 1. Tạo tài khoản và nhận quyền (làm 1 lần)
+1. **Commit + push** lên nhánh `main` chỉ để **lưu code** lên GitHub. Không máy nào thay đổi.
+2. **Gắn tag phiên bản** (vd. `v15.3.3`) rồi push tag là **phát hành**:
+   - GitHub Actions tự build bộ cài `MOS_VHU_Setup.exe` (khoảng 5–10 phút).
+   - Bộ cài được đăng ở https://github.com/PhatLam0810/mos-vhu/releases/latest.
+   - Mọi máy đã cài app, ở **lần mở app kế tiếp**, tự tải bản mới, cài đè, rồi tự mở lại.
+   - Cập nhật là **bắt buộc**: không dùng tiếp được bản cũ.
+3. **Số phiên bản luôn phải tăng.** Máy chỉ cập nhật khi thấy số lớn hơn số đang cài.
+   - Sửa lỗi nhỏ: tăng số cuối (`v15.3.2` → `v15.3.3`).
+   - Thêm tính năng: tăng số giữa và đặt số cuối về 0 (`v15.3.3` → `v15.4.0`).
+   - Không bao giờ dùng lại hay xoá một tag đã phát hành.
+4. Không tự sửa các file sau nếu người dùng không yêu cầu, vì chúng điều khiển việc build và cập nhật:
+   `.github/workflows/release.yml`, `build/installer.iss`, `moslab/updater.py`, `moslab/version.py`.
+   File `moslab/version.py` được GitHub tự ghi đè theo tag, nên **không cần sửa tay**.
+5. Không đưa mật khẩu, token hay dữ liệu sinh viên vào repo. Repo là công khai.
 
-1. Vào https://github.com/signup, tạo tài khoản bằng email của bạn, xác nhận email.
-2. Gửi **tên tài khoản GitHub** (username) cho chủ repo (anh Phát).
-3. Chủ repo mời bạn: repo `mos-vhu` → **Settings → Collaborators → Add people** → nhập username → quyền **Write**.
-4. Mở email mời (hoặc https://github.com/notifications) → **Accept invitation**.
+## Bước 1. Chuẩn bị (chỉ làm 1 lần trên mỗi máy)
 
-## 2. Cài công cụ (làm 1 lần, máy Windows)
-
-1. Cài Git: https://git-scm.com/download/win (để mặc định, bấm Next đến hết).
-2. Cài Python 3.11: https://www.python.org/downloads/ (tick **Add python.exe to PATH**).
-3. Mở **PowerShell**, cấu hình tên hiển thị khi commit:
+1. Tạo tài khoản tại https://github.com/signup, xác nhận email, rồi gửi **username GitHub** cho chủ repo.
+2. Chủ repo mời vào repo (Settings → Collaborators → Add people → quyền Write).
+   Mở email mời hoặc https://github.com/notifications rồi bấm **Accept invitation**.
+3. Cài **Git**: https://git-scm.com/download/win (để mặc định, bấm Next đến hết).
+4. Cài **Python 3.11**: https://www.python.org/downloads/ (tick **Add python.exe to PATH**).
+5. Mở PowerShell và chạy:
    ```powershell
    git config --global user.name "Ten Cua Ban"
    git config --global user.email "email-github-cua-ban@example.com"
-   ```
-4. Tải code về (lần đầu sẽ bật cửa sổ đăng nhập GitHub, đăng nhập bằng tài khoản ở bước 1):
-   ```powershell
    cd $HOME\Documents
    git clone https://github.com/PhatLam0810/mos-vhu.git
    cd mos-vhu
    python -m pip install -r requirements.txt
    ```
-5. Chạy thử app từ mã nguồn: nhấp đúp `BAT_DAU_TIENG_VIET.bat` (bản chạy từ mã nguồn không tự cập nhật).
+   Lần đầu Git sẽ bật cửa sổ đăng nhập GitHub: đăng nhập bằng tài khoản ở mục 1.
 
-## 3. Mỗi lần sửa code
-
-```powershell
-cd $HOME\Documents\mos-vhu
-git pull                      # lấy code mới nhất trước khi sửa
-# ... sửa code, chạy thử ...
-python qa\KIEM_THU_UPDATER.py # phải in "OK"
-git add -A
-git commit -m "Mo ta ngan thay doi, vd: sua cham diem Excel P3 T2"
-git push
-```
-
-Nếu `git push` báo bị từ chối (rejected) vì có người khác vừa đẩy code: chạy `git pull` rồi `git push` lại.
-
-## 4. Phát hành bản mới cho 100 máy
-
-Chỉ làm khi đã chạy thử kỹ bản trên máy mình.
+## Bước 2. Trước mỗi lần sửa code
 
 ```powershell
 cd $HOME\Documents\mos-vhu
 git pull
-git tag v15.4.0               # đổi thành số lớn hơn bản đang phát hành
-git push origin v15.4.0
 ```
 
-Sau đó mở https://github.com/PhatLam0810/mos-vhu/actions và chờ dòng **Release** có dấu ✓ xanh (khoảng 5–10 phút).
-Xong thì bản mới nằm ở https://github.com/PhatLam0810/mos-vhu/releases/latest.
-Mỗi máy sẽ tự tải và cài bản mới ở lần mở app kế tiếp.
+Luôn chạy `git pull` trước để lấy code mới nhất, tránh xung đột với người khác.
 
-- Dấu ✗ đỏ: bấm vào để xem lỗi, sửa code, rồi phát hành bằng một số phiên bản **mới hơn** (vd. `v15.4.1`).
-- Muốn quay về bản cũ: sửa code về như cũ (`git revert ...`), rồi phát hành bằng số **mới hơn**. Không thể phát hành số nhỏ hơn.
-- Xem phiên bản mới nhất đã phát hành: `git tag --sort=-v:refname | Select-Object -First 1`.
+## Bước 3. Sửa code, chạy thử, lưu lên GitHub
 
-## 5. Cấu trúc liên quan đến cập nhật (không cần sửa)
+1. Sửa code.
+2. Chạy thử app từ mã nguồn bằng cách nhấp đúp `BAT_DAU_TIENG_VIET.bat`.
+   Bản chạy từ mã nguồn không tự cập nhật, đó là bình thường.
+3. Chạy kiểm thử, phải in ra dòng bắt đầu bằng `OK`:
+   ```powershell
+   python qa\KIEM_THU_UPDATER.py
+   ```
+4. Lưu lên GitHub:
+   ```powershell
+   git add -A
+   git commit -m "Mo ta ngan thay doi, vd: sua cham diem Excel P3 T2"
+   git push
+   ```
+   - Nếu `git push` báo **rejected** (có người vừa đẩy code): chạy `git pull` rồi `git push` lại.
+   - Nếu `git pull` báo **conflict**: dừng lại, báo người dùng biết file nào bị xung đột, không tự xoá code của người khác.
 
-- `moslab/version.py`: số phiên bản, được ghi đè tự động theo tag khi build.
-- `moslab/updater.py`: mỗi lần mở app, đọc `latest.json` của bản phát hành mới nhất, tải bộ cài, kiểm tra SHA256, cài im lặng rồi tự mở lại app.
-- `build/installer.iss`: bộ cài Windows (Inno Setup), cho chọn thư mục cài và tạo biểu tượng Desktop.
-- `.github/workflows/release.yml`: GitHub tự build và phát hành khi có tag `v*.*.*`.
+Có thể lặp lại Bước 3 nhiều lần. Đến đây **chưa máy nào thay đổi**.
+
+## Bước 4. Phát hành bản mới cho tất cả các máy
+
+> **AI: phải hỏi người dùng "Phát hành bản vX.Y.Z cho tất cả máy?" và chờ họ đồng ý rồi mới làm.**
+
+1. Đảm bảo code đã push (Bước 3) và đã chạy thử ổn.
+2. Xem số phiên bản đang phát hành mới nhất:
+   ```powershell
+   git pull --tags
+   git tag --sort=-v:refname | Select-Object -First 1
+   ```
+3. Chọn số mới lớn hơn số vừa thấy, theo quy tắc ở mục "Cách dự án hoạt động". Ví dụ đang `v15.3.2` thì sửa lỗi nhỏ dùng `v15.3.3`.
+4. Gắn tag và đẩy lên (thay `v15.3.3` bằng số đã chọn):
+   ```powershell
+   git tag v15.3.3
+   git push origin v15.3.3
+   ```
+5. Mở https://github.com/PhatLam0810/mos-vhu/actions và chờ dòng **Release** mới nhất:
+   - **✓ xanh**: xong. Kiểm tra https://github.com/PhatLam0810/mos-vhu/releases/latest đã hiện bản mới
+     với file `MOS_VHU_Setup.exe` và `latest.json`.
+   - **✗ đỏ**: build lỗi, **không máy nào bị ảnh hưởng**. Bấm vào để xem lỗi, sửa code (Bước 3), rồi phát hành
+     lại với số **mới hơn** (vd. `v15.3.4`). Không xoá, không dùng lại tag lỗi.
+6. Báo người dùng: "Đã phát hành vX.Y.Z. Các máy sẽ tự cập nhật ở lần mở app kế tiếp (app đang mở phải tắt rồi mở lại)."
+
+## Xử lý tình huống
+
+- **Bản mới bị lỗi, cần quay về như cũ:** không thể phát hành số nhỏ hơn. Hãy hoàn tác code bằng
+  `git revert <mã-commit>` (xem mã bằng `git log --oneline`), push, rồi phát hành với số **mới hơn**.
+- **Máy không tự cập nhật:** máy phải vào được `github.com`. Lỗi cập nhật được ghi trong
+  `%LOCALAPPDATA%\MOS_VHU\update.log` trên máy đó.
+- **Cài app lên máy mới:** tải bộ cài từ
+  https://github.com/PhatLam0810/mos-vhu/releases/latest/download/MOS_VHU_Setup.exe
+  (xem thêm `HUONG_DAN_CAI_DAT_MAY.md`).
+- Hai file "Source code (zip / tar.gz)" trong trang Releases do GitHub tự tạo, không cần quan tâm.
+
+## Tóm tắt nhanh
+
+| Muốn làm gì | Lệnh |
+|---|---|
+| Lấy code mới nhất | `git pull` |
+| Lưu code lên GitHub (chưa phát hành) | `git add -A`, `git commit -m "..."`, `git push` |
+| Xem bản phát hành mới nhất | `git tag --sort=-v:refname \| Select-Object -First 1` |
+| Phát hành cho mọi máy (hỏi người dùng trước) | `git tag vX.Y.Z`, `git push origin vX.Y.Z` |
