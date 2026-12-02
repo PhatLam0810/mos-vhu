@@ -1,0 +1,9 @@
+Item #	Description	Inventory	 Price 	 Total 
+200001	Wireless Bluetooth Earbuds	12	 $89.99 	 $1,079.88 
+200002	USB-C Fast Charger 65W	8	 $49.99 	 $399.92 
+200003	Smartphone Case w/ MagSafe	15	 $29.99 	 $449.85 
+200004	Portable Power Bank 20000mAh	6	 $39.99 	 $239.94 
+200005	Wireless Charging Pad	9	 $34.99 	 $314.91 
+200006	Gaming Mouse RGB	7	$59.99	$419.93
+200007	Mechanical Keyboard	3	$129.99	$389.97
+200008	4K Webcam HD	5	$89.99	$449.95

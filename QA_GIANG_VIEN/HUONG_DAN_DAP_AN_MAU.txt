@@ -1,0 +1,14 @@
+THƯ MỤC ĐÁP ÁN CHUẨN DO GIẢNG VIÊN NGHIỆM THU
+
+Không đưa ảnh màn hình hoặc tệp làm đúng chưa được Word 365 lưu vào đây.
+Nếu có Task Style Set không lưu mã preset ổn định, giảng viên thực hiện trực tiếp
+trên Microsoft Word 365, lưu đúng một bản dựa trên tệp đề gốc:
+W365_B1_P4_T1.docx (Lines Stylish)
+W365_B2_P7_T1.docx (Centered)
+W365_B3_P1_T1.docx (Lines Simple)
+
+Sau khi có tệp mẫu, chạy NGHIEM_THU_WINDOWS.bat và so khớp kết quả Đạt/Chưa đạt.
+Các mẫu phải được kiểm tra lại nếu phiên bản Office thay đổi.
+Không xuất bản tệp đáp án mẫu trong bộ cài sinh viên.
+
+Lưu ý: V14.2 KHÔNG đọc đáp án mẫu từ thư mục này để chấm; cần kết nối đáp án mẫu đã ký hoặc xác minh phía server.

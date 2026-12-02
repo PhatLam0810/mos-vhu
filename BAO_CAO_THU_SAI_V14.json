@@ -1,0 +1,47 @@
+{
+  "negative_synthetic_cases": 8,
+  "false_passes": 0,
+  "cases": [
+    {
+      "id": "W365_B3_P1_T7",
+      "status": "FAIL",
+      "detail": "Thuộc tính title: 'Taco cart - wrong'; cần 'Taco cart'"
+    },
+    {
+      "id": "W365_B2_P5_T1",
+      "status": "FAIL",
+      "detail": "Thuộc tính category: 'Dinosaur'; cần 'Dinosaurs'"
+    },
+    {
+      "id": "W365_B1_P2_T1",
+      "status": "FAIL",
+      "detail": "Lề trang cần {'top': 1.2, 'bottom': 1.2, 'left': 0.7, 'right': 0.7} inch; quan sát [{'top': 0.7, 'bottom': 0.7, 'left': 1.2, 'right': 1.2}]"
+    },
+    {
+      "id": "X365_B1_P1_T2",
+      "status": "FAIL",
+      "detail": "Cột 2–7 có độ rộng [10.0, 10.0, 10.0, 10.0, 10.0, 10.0]; cần 12"
+    },
+    {
+      "id": "X365_B1_P4_T1",
+      "status": "FAIL",
+      "detail": "Freeze Panes: ySplit=1.0; state=frozen; cần 2 hàng"
+    },
+    {
+      "id": "X365_B3_P3_T3",
+      "status": "FAIL",
+      "detail": "IF at Working Hours!H4: IF(J4>30,\"YES\",\"NO\"); expected IF(J4>40,\"YES\",\"NO\")"
+    },
+    {
+      "id": "X365_B3_P3_T4",
+      "status": "FAIL",
+      "detail": "UPPER at Working Hours!I4: LOWER(A4); expected UPPER(A4)"
+    },
+    {
+      "id": "X365_B3_P7_T3",
+      "status": "FAIL",
+      "detail": "Food Stock!G1: công thức AVERAGE(C2:C9); cần AVERAGE trên toàn bộ Cost (C2:C49)."
+    }
+  ],
+  "caveat": "Synthetic package edits only, not real Office Windows"
+}

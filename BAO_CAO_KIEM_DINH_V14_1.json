@@ -1,0 +1,42 @@
+{
+  "product": "MOS – Trung tâm Tin học VHU 365 V14.1 (QA ONLY)",
+  "date": "2026-12-02",
+  "subjects": [
+    "Word 365",
+    "Excel 365"
+  ],
+  "projects": 38,
+  "tasks": 188,
+  "source_master_sha256_all_match_v14": true,
+  "no_original_question_bank_reintroduced": true,
+  "powerpoint_visible": false,
+  "new_task_specific_checker_count": 25,
+  "existing_or_new_rule_count": 164,
+  "remaining_without_rule_count": 24,
+  "untouched_master_check_status_counts": {
+    "FAIL": 148,
+    "REVIEW": 40
+  },
+  "false_pass_on_untouched_master_count": 0,
+  "synthetic_positive_fixtures_validated": [
+    "W365_B1_P1_T2",
+    "X365_B1_P2_T1",
+    "W365_B1_P5_T3",
+    "W365_B2_P5_T3",
+    "X365_B1_P3_T3",
+    "X365_B3_P7_T2"
+  ],
+  "synthetic_negative_fixtures_validated": [
+    "W365_B1_P1_T2 wrong-font",
+    "W365_B1_P1_T2 wrong-code",
+    "W365_B1_P1_T2 wrong-position"
+  ],
+  "test_boundary": "Synthetic OOXML examples do not prove results in real Windows Microsoft 365. Remaining Task tests and all saved real Office answer files require instructor QA before production.",
+  "release_status": "TEST BUILD ONLY - DO NOT USE TO FINALIZE STUDENT SCORES",
+  "video_example": {
+    "source": "MOS Word 365-Practice 1 - project 1.mp4",
+    "task": "W365_B1_P1_T2",
+    "timecode": "00:02:09",
+    "observed": "Webdings 225 preceding Caution in Unmolding Your Bake"
+  }
+}

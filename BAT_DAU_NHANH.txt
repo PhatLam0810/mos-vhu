@@ -1,0 +1,19 @@
+MOS - TRUNG TAM TIN HOC VHU V15.3
+BAN KIEM THU NOI BO
+
+1. Giai nen toan bo ZIP vao thu muc moi.
+2. Windows co Python 3 va Microsoft Word/Excel 365 desktop.
+3. Quan tri vien kiem tra cau hinh LearnNest trong auth_config.json.
+4. Chay CAI_DAT_WINDOWS.bat neu chua cai thu vien.
+5. Chay BAT_DAU_TIENG_VIET.bat hoac START_ENGLISH.bat.
+6. Dang nhap LearnNest, chon Word/Excel 365 va Luyen tap hoac Thi thu.
+7. Luyen tap: Task tang dan, goi y cu dong khi doi Task; khong co video.
+8. Thi thu: 50 phut cho ca bai, 1000 diem, dat tu 700; ket qua sau nop bai.
+9. Tao EXE tren Windows bang TAO_EXE_WINDOWS.bat (ZIP chua co EXE).
+10. Xem BAO_CAO_NANG_CAP_MOS_V15_2.md va README_HUONG_DAN.md.
+
+Kiem tra bo de: KIEM_TRA_BO_DE.bat.
+Kiem tra hoi quy: py -3 qa\KIEM_THU_V15_2.py.
+Chua nghiem thu cham diem chinh thuc tren Office 365 Windows.
+Khong phat ma nguon va auth_config.json cho sinh vien.
+Kiem tra file Office da luu: KIEM_TRA_FILE_DAP_AN.bat.

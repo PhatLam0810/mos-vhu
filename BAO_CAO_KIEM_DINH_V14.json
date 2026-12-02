@@ -1,0 +1,1337 @@
+{
+  "build": "MOS Trung tam Tin hoc VHU V14 - 365 Word Excel",
+  "projects": 38,
+  "tasks": 188,
+  "source_sha256_checked": 38,
+  "baseline_results": {
+    "FAIL": 123,
+    "REVIEW": 65
+  },
+  "provisional_programmed_rules": 146,
+  "tasks_not_mapped_to_automatic_rule": 42,
+  "synthetic_positive_cases": 14,
+  "synthetic_negative_cases": 8,
+  "windows_office_365_end_to_end_tests": 0,
+  "real_LearnNest_login_verified_here": false,
+  "fresh_attempts_verified": true,
+  "student_distribution_approved": false,
+  "caution": "provisional engine needs independent instructor Office 365 right/wrong test per Task",
+  "records": [
+    {
+      "id": "W365_B1_P1_T1",
+      "baseline_status": "FAIL",
+      "reason": "Chưa bật Different First Page trong tài liệu.",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B1_P1_T2",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nTrong mục \"Removing from the Pan\", chèn một ký tự đạ",
+      "has_rule": false,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B1_P1_T3",
+      "baseline_status": "FAIL",
+      "reason": "Line spacing được lưu: [('360', 'auto'), ('360', 'auto'), ('360', 'auto'), ('360', 'auto'), ('360', 'auto'), ('360', 'auto'), ('360', 'auto'), ('360', 'auto')]; yêu cầu 1.4 lines.",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B1_P1_T4",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nTrong mục \"Best Sellers\", tiếp tục đánh số cho danh ",
+      "has_rule": false,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B1_P1_T5",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nTrong mục \"Key Clients\", áp dụng hiệu ứng Soft Round",
+      "has_rule": false,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B1_P1_T6",
+      "baseline_status": "FAIL",
+      "reason": "Chưa phát hiện ảnh mới đổi Wrap Text thành Tight.",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B1_P2_T1",
+      "baseline_status": "FAIL",
+      "reason": "Lề trang cần {'top': 1.2, 'bottom': 1.2, 'left': 0.7, 'right': 0.7} inch; quan sát [{'top': 1.0, 'bottom': 1.0, 'left': 1.0, 'right': 1.0}]",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B1_P2_T2",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nTrong mục Exclusions, xóa toàn bộ định dạng khỏi đoạ",
+      "has_rule": false,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B1_P2_T3",
+      "baseline_status": "FAIL",
+      "reason": "Khoảng cách ô: [None]; cần 0.05 inch",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B1_P2_T4",
+      "baseline_status": "FAIL",
+      "reason": "Footnotes cũ=1; còn 1; Endnotes=0.",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B1_P3_T1",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nTrong đầu trang (header) của tài liệu, áp dụng hiệu ",
+      "has_rule": false,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B1_P3_T2",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nTrong mục 'Our Resource Library', thay đổi danh sách",
+      "has_rule": false,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B1_P3_T3",
+      "baseline_status": "FAIL",
+      "reason": "Footnote cần chứa chính xác: Free membership",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B1_P3_T4",
+      "baseline_status": "FAIL",
+      "reason": "Track Changes còn lại: 3; trước=3",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B1_P4_T1",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nÁp dụng bộ kiểu dáng (style set) Lines (Stylish) cho",
+      "has_rule": false,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B1_P4_T2",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nTrong hàng đầu tiên của bảng, áp dụng kiểu (style) I",
+      "has_rule": false,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B1_P4_T3",
+      "baseline_status": "FAIL",
+      "reason": "Ngắt phần kiểu continuous: 0 → 0",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B1_P4_T4",
+      "baseline_status": "FAIL",
+      "reason": "Lặp lại hàng đầu bảng: [False]",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B1_P4_T5",
+      "baseline_status": "REVIEW",
+      "reason": "Không tìm thấy byte ảnh nguyên gốc trong DOCX; Word có thể đã chuyển mã ảnh, cần so sánh ảnh đã chèn.",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B1_P5_T1",
+      "baseline_status": "FAIL",
+      "reason": "Văn bản cần thay: 'repair' → 'maintain'; còn 6 chuỗi cũ, thêm 0 chuỗi mới.",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B1_P5_T2",
+      "baseline_status": "FAIL",
+      "reason": "Chưa tìm thấy hàng bảng được gộp toàn bộ thành một ô.",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B1_P5_T3",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nCập nhật lại mục lục (table of contents) để chỉ hiển",
+      "has_rule": false,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B1_P5_T4",
+      "baseline_status": "FAIL",
+      "reason": "Chưa phát hiện ảnh mới đổi Wrap Text thành Square.",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B1_P5_T5",
+      "baseline_status": "REVIEW",
+      "reason": "Trạng thái Resolved của nhận xét cần đối chiếu bằng Microsoft Word.",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B1_P6_T1",
+      "baseline_status": "FAIL",
+      "reason": "Bookmark cần tồn tại: Students; tìm thấy 0.",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B1_P6_T2",
+      "baseline_status": "FAIL",
+      "reason": "Bảng mới 6 hàng × 2 cột; văn bản đầu bảng Grade, Grade Range",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B1_P6_T3",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nTrong mục Prerequisites, bắt đầu danh sách đánh số t",
+      "has_rule": false,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B1_P6_T4",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nTại khoảng trống ở cuối trang 2, chèn hình dạng Scro",
+      "has_rule": false,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B1_P6_T5",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nTại trang 1, thay đổi màu viền của hình ảnh bằng các",
+      "has_rule": false,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B2_P1_T1",
+      "baseline_status": "REVIEW",
+      "reason": "Tệp đầu ra Memo.txt có thể được lưu ở Documents hoặc vị trí mặc định của Word; phần mềm chưa xác minh được vị trí và nguồn gốc. Không tự chấm sai.",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B2_P2_T1",
+      "baseline_status": "REVIEW",
+      "reason": "Tệp đầu ra MeetingPlan.dotx có thể được lưu ở Documents hoặc vị trí mặc định của Word; phần mềm chưa xác minh được vị trí và nguồn gốc. Không tự chấm sai.",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B2_P3_T1",
+      "baseline_status": "FAIL",
+      "reason": "Số section Landscape từ 0 lên 0; cần xác nhận section đích.",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B2_P3_T2",
+      "baseline_status": "FAIL",
+      "reason": "Độ rộng cột quan sát: [2.8090277777777777, 2.671527777777778, 2.8090277777777777, 2.671527777777778, 2.8090277777777777, 2.671527777777778, 2.8090277777777777, 2.671527777777778]; ",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B2_P3_T3",
+      "baseline_status": "REVIEW",
+      "reason": "Tệp gốc đã có thuộc tính này; không chấm Đạt khi sinh viên chưa thao tác.",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B2_P3_T4",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nTrong mục \"Product Details\", sử dụng tính năng 3D Mo",
+      "has_rule": false,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B2_P3_T5",
+      "baseline_status": "FAIL",
+      "reason": "Mô tả Alt Text trong các hình: ['']",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B2_P4_T1",
+      "baseline_status": "REVIEW",
+      "reason": "Tệp gốc đã có thuộc tính này; không chấm Đạt khi sinh viên chưa thao tác.",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B2_P4_T2",
+      "baseline_status": "FAIL",
+      "reason": "Còn Header/Footer/Watermark reference: 6/3",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B2_P4_T3",
+      "baseline_status": "FAIL",
+      "reason": "Hai đoạn cuối Exactly 14 pt: [None, None]",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B2_P4_T4",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nÁp dụng kiểu (style) Intense Emphasis cho đoạn văn n",
+      "has_rule": false,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B2_P4_T5",
+      "baseline_status": "FAIL",
+      "reason": "Columns=2 Spacing≈0.32 inch.",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B2_P5_T1",
+      "baseline_status": "FAIL",
+      "reason": "Thuộc tính category: ''; cần 'Dinosaurs'",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B2_P5_T2",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nTrong mục Children Love Dinosaurs, sao chép định dạn",
+      "has_rule": false,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B2_P5_T3",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nTrong mục Key Facts About Dinosaurs, sắp xếp dữ liệu",
+      "has_rule": false,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B2_P5_T4",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nTrong mục Key Facts About Dinosaurs, thay đổi cấp độ",
+      "has_rule": false,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B2_P5_T5",
+      "baseline_status": "REVIEW",
+      "reason": "Chèn mô hình 3D cần kiểm tra trong Word; chỉ thấy ảnh xem trước trong DOCX là chưa đủ.",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B2_P5_T6",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nTrong mục Key Facts About Dinosaurs, áp dụng hiệu ứn",
+      "has_rule": false,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B2_P6_T1",
+      "baseline_status": "FAIL",
+      "reason": "Văn bản cần thay: 'available balance' → 'balance'; còn 6 chuỗi cũ, thêm 0 chuỗi mới.",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B2_P6_T2",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nTrong mục Banking Fees, chuyển đổi văn bản phân tách",
+      "has_rule": false,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B2_P6_T3",
+      "baseline_status": "FAIL",
+      "reason": "Table of Contents field count 0 → 0.",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B2_P6_T4",
+      "baseline_status": "FAIL",
+      "reason": "Tìm văn bản mới: 24-hour account access",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B2_P6_T5",
+      "baseline_status": "FAIL",
+      "reason": "Số comment: 1 → 1 (cần đối chiếu đúng comment gắn với 3,000).",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B2_P7_T1",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nÁp dụng bộ kiểu dáng (style set) Centered cho tài li",
+      "has_rule": false,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B2_P7_T2",
+      "baseline_status": "FAIL",
+      "reason": "Chưa tìm thấy hàng bảng được gộp toàn bộ thành một ô.",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B2_P7_T3",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nTrong mục Immortalize your best moments!, chuyển đổi",
+      "has_rule": false,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B2_P7_T4",
+      "baseline_status": "FAIL",
+      "reason": "Chưa có tệp cước chú trong tài liệu.",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B2_P7_T5",
+      "baseline_status": "FAIL",
+      "reason": "Track Changes còn lại: 5; trước=5",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B3_P1_T1",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nÁp dụng bộ kiểu dáng (style set) Lines (Simple) cho ",
+      "has_rule": false,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B3_P1_T2",
+      "baseline_status": "FAIL",
+      "reason": "Tô sáng tangy BBQ drizzle: {''}",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B3_P1_T3",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nThay đổi ký hiệu đầu dòng (bullets) trong văn bản th",
+      "has_rule": false,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B3_P1_T4",
+      "baseline_status": "FAIL",
+      "reason": "Ký hiệu ® phải nằm ngay sau Mexican",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B3_P1_T5",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nSử dụng tính năng Go to để đi đến phần 2 (section 2)",
+      "has_rule": false,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B3_P1_T6",
+      "baseline_status": "FAIL",
+      "reason": "Số section Landscape từ 0 lên 0; cần xác nhận section đích.",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B3_P1_T7",
+      "baseline_status": "FAIL",
+      "reason": "Thuộc tính title: ''; cần 'Taco cart'",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B3_P2_T1",
+      "baseline_status": "FAIL",
+      "reason": "Chưa tìm thấy hàng bảng được gộp toàn bộ thành một ô.",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B3_P2_T2",
+      "baseline_status": "FAIL",
+      "reason": "Alt Text của bảng: Title='Remote Control'; Description='Rock Crawling RC'",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B3_P2_T3",
+      "baseline_status": "REVIEW",
+      "reason": "Chưa thể xác nhận hình mới đúng loại, đúng vị trí và nội dung chỉ từ chuỗi văn bản trong DOCX.",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B3_P2_T4",
+      "baseline_status": "REVIEW",
+      "reason": "Chưa thể xác nhận hình mới đúng loại, đúng vị trí và nội dung chỉ từ chuỗi văn bản trong DOCX.",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B3_P3_T1",
+      "baseline_status": "FAIL",
+      "reason": "Watermark do not copy: False",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B3_P3_T2",
+      "baseline_status": "FAIL",
+      "reason": "Năm trích dẫn 2026 trong bibliography sources.",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B3_P3_T3",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nDi chuyển hình ảnh trong tài liệu đến vị trí nằm bên",
+      "has_rule": false,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B3_P3_T4",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nÁp dụng kiểu (picture style) Relaxed Perspective, Wh",
+      "has_rule": false,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B3_P3_T5",
+      "baseline_status": "FAIL",
+      "reason": "Ngắt phần kiểu evenPage: 0 → 0",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B3_P3_T6",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nLoại bỏ thông tin cá nhân (personal information) tro",
+      "has_rule": false,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B3_P4_T1",
+      "baseline_status": "FAIL",
+      "reason": "Bảng mới 4 hàng × 5 cột; văn bản đầu bảng None, None",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B3_P4_T2",
+      "baseline_status": "FAIL",
+      "reason": "Table styles: []",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B3_P4_T3",
+      "baseline_status": "FAIL",
+      "reason": "Nội dung đầu trang: Master Desktop Support",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B3_P4_T4",
+      "baseline_status": "FAIL",
+      "reason": "Bookmark cần tồn tại: Time; tìm thấy 0.",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B3_P5_T1",
+      "baseline_status": "FAIL",
+      "reason": "Đã thêm 0/1 đoạn từ com.docx",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B3_P5_T2",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nChèn sơ đồ SmartArt kiểu Vertical Box List vào tài l",
+      "has_rule": false,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B3_P5_T3",
+      "baseline_status": "REVIEW",
+      "reason": "Nội dung phải nằm trong SmartArt đúng vị trí; kiểm tra chữ trong toàn tài liệu là chưa đủ.",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B3_P5_T4",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nÁp dụng kiểu Intense Effect cho SmartArt, và đổi màu",
+      "has_rule": false,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B3_P5_T5",
+      "baseline_status": "REVIEW",
+      "reason": "Cần xác minh trang bìa Banded và đúng Content Control, không chỉ tìm văn bản.",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B3_P5_T6",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nChèn đầu trang kiểu Facet (Even Page) vào tài liệu, ",
+      "has_rule": false,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B3_P6_T1",
+      "baseline_status": "FAIL",
+      "reason": "Văn bản cần thay: 'falls' → 'drops'; còn 1 chuỗi cũ, thêm 0 chuỗi mới.",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B3_P6_T2",
+      "baseline_status": "FAIL",
+      "reason": "Tìm văn bản mới: Short Term Forecast",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B3_P6_T3",
+      "baseline_status": "REVIEW",
+      "reason": "Không tìm thấy byte ảnh nguyên gốc trong DOCX; Word có thể đã chuyển mã ảnh, cần so sánh ảnh đã chèn.",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B3_P6_T4",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nThay đổi nội dung của danh sách đánh số bắt đầu từ \"",
+      "has_rule": false,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B3_P6_T5",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nĐịnh dạng danh sách đánh số trong tài liệu bắt đầu b",
+      "has_rule": false,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B3_P6_T6",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nÁp dụng kiểu WordArt Fill: White; Outline: Orange, A",
+      "has_rule": false,
+      "subject": "Word"
+    },
+    {
+      "id": "W365_B3_P6_T7",
+      "baseline_status": "FAIL",
+      "reason": "Đã xóa nội dung bookmark Forecast nhưng không đánh giá vùng ngoài.",
+      "has_rule": true,
+      "subject": "Word"
+    },
+    {
+      "id": "X365_B1_P1_T1",
+      "baseline_status": "FAIL",
+      "reason": "Dữ liệu Subs.txt: 9 dòng; worksheet ứng viên ['Subs'].",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B1_P1_T2",
+      "baseline_status": "REVIEW",
+      "reason": "Tệp chưa có độ rộng riêng của một số cột; cần kiểm tra Excel.",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B1_P1_T3",
+      "baseline_status": "FAIL",
+      "reason": "Sparkline 0; missing ['F6', 'F7', 'F8', 'F9', 'F10', 'F11', 'F12', 'F13', 'F14']",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B1_P1_T4",
+      "baseline_status": "FAIL",
+      "reason": "Bảng Class vẫn là Excel Table.",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B1_P1_T5",
+      "baseline_status": "FAIL",
+      "reason": "Chưa có chart sheet mang tên Grads Chart.",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B1_P1_T6",
+      "baseline_status": "FAIL",
+      "reason": "Axis title 'Hours' có trong biểu đồ.",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B1_P2_T1",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nSao chép định dạng của tiêu đề và tiêu đề phụ từ tra",
+      "has_rule": false,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B1_P2_T2",
+      "baseline_status": "FAIL",
+      "reason": "Tên bảng NV: ['Table40']",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B1_P2_T3",
+      "baseline_status": "FAIL",
+      "reason": "Tô xen kẽ hàng trong bảng: 0",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B1_P2_T4",
+      "baseline_status": "FAIL",
+      "reason": "Không có công thức tại Criteria!B28",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B1_P2_T5",
+      "baseline_status": "FAIL",
+      "reason": "Không có công thức tại Exams!E14",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B1_P2_T6",
+      "baseline_status": "FAIL",
+      "reason": "Chart Legend states=[True]",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B1_P3_T1",
+      "baseline_status": "REVIEW",
+      "reason": "Chưa có tiêu chí chấm Excel đủ chặt.",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B1_P3_T2",
+      "baseline_status": "FAIL",
+      "reason": "Số nhóm Conditional Formatting còn lại: 1",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B1_P3_T3",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nTrong trang tính “NY City”, thực hiện sắp xếp nhiều ",
+      "has_rule": false,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B1_P3_T4",
+      "baseline_status": "FAIL",
+      "reason": "Không có công thức tại NY City!D15",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B1_P3_T5",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nTrong trang tính “NY City”, tạo biểu đồ cột ghép (Cl",
+      "has_rule": false,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B1_P3_T6",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nTrong trang tính “Air Miles”, đối với biểu đồ “Air M",
+      "has_rule": false,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B1_P4_T1",
+      "baseline_status": "FAIL",
+      "reason": "Chưa cố định hàng.",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B1_P4_T2",
+      "baseline_status": "FAIL",
+      "reason": "Định dạng A1: ['center']; yêu cầu left",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B1_P4_T3",
+      "baseline_status": "FAIL",
+      "reason": "IconSets: []",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B1_P4_T4",
+      "baseline_status": "REVIEW",
+      "reason": "Tệp gốc đã có thuộc tính này; không chấm Đạt khi sinh viên chưa thao tác.",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B1_P4_T5",
+      "baseline_status": "FAIL",
+      "reason": "Cột Estimated Value: có 13 công thức chưa đạt / thiếu nguồn; ví dụ ['G3', 'G4', 'G5', 'G6', 'G7']",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B1_P4_T6",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nTrong trang tính “Summary”, áp dụng bảng màu Color P",
+      "has_rule": false,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B1_P5_T1",
+      "baseline_status": "FAIL",
+      "reason": "Vùng in của Jan: Jan!$A$4:$F$25; cần $A$4:$D$25",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B1_P5_T3",
+      "baseline_status": "FAIL",
+      "reason": "Bộ lọc Mar.Policy Type: []; cần đúng PM",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B1_P5_T4",
+      "baseline_status": "FAIL",
+      "reason": "Cột Discount: có 8 công thức chưa đạt / thiếu nguồn; ví dụ ['G5', 'G6', 'G7', 'G8', 'G9']",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B1_P5_T5",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nTrong trang tính “Summary”, thêm mô tả văn bản thay ",
+      "has_rule": false,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B1_P6_T1",
+      "baseline_status": "FAIL",
+      "reason": "Đã xóa dữ liệu trong vùng Ex_Rate=Exchange!$A$12:$B$12, còn 2 ô có dữ liệu.",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B1_P6_T2",
+      "baseline_status": "FAIL",
+      "reason": "Number Format IDs: [166, 166, 166, 166, 166, 166, 166, 166, 166, 166] → ['0.0000', '0.0000', '0.0000', '0.0000']",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B1_P6_T3",
+      "baseline_status": "REVIEW",
+      "reason": "Chưa có tiêu chí chấm Excel đủ chặt.",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B1_P6_T4",
+      "baseline_status": "FAIL",
+      "reason": "Cột Monthly Average: có 9 công thức chưa đạt / thiếu nguồn; ví dụ ['G5', 'G6', 'G7', 'G8', 'G9']",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B1_P6_T5",
+      "baseline_status": "REVIEW",
+      "reason": "Không tìm thấy duy nhất cột Email Address trong Excel Table.",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B1_P6_T6",
+      "baseline_status": "FAIL",
+      "reason": "Nguồn dữ liệu biểu đồ đã thay đổi; cần kiểm tra chiều hàng/cột.",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B2_P1_T1",
+      "baseline_status": "FAIL",
+      "reason": "Tên bảng Product: ['Table1']",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B2_P1_T2",
+      "baseline_status": "FAIL",
+      "reason": "Chart Title=False, Data Labels positions=[]",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B2_P1_T3",
+      "baseline_status": "FAIL",
+      "reason": "Định dạng A5:G5: [None, None, None, None, None, None, None]; yêu cầu 1",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B2_P1_T4",
+      "baseline_status": "FAIL",
+      "reason": "Average score: kiểm tra 24 dòng, chưa đạt [('F6', ''), ('F7', ''), ('F8', '')].",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B2_P1_T5",
+      "baseline_status": "FAIL",
+      "reason": "Cell Style Inven!A2: ['Normal']",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B2_P2_T1",
+      "baseline_status": "FAIL",
+      "reason": "Định dạng A4:F4: [None, None, None, None, None, None]; yêu cầu 1",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B2_P2_T2",
+      "baseline_status": "FAIL",
+      "reason": "Chart Style: ['102', '2']; cần 7",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B2_P2_T3",
+      "baseline_status": "FAIL",
+      "reason": "CF Revenue!B5:B12 rules: []",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B2_P2_T4",
+      "baseline_status": "FAIL",
+      "reason": "Cột Qr 2: có 8 công thức chưa đạt / thiếu nguồn; ví dụ ['C5', 'C6', 'C7', 'C8', 'C9']",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B2_P2_T5",
+      "baseline_status": "FAIL",
+      "reason": "Vùng được đặt tên Program: []",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B2_P3_T1",
+      "baseline_status": "FAIL",
+      "reason": "Cột Agent ID: có 12 công thức chưa đạt / thiếu nguồn; ví dụ ['B5', 'B6', 'B7', 'B8', 'B9']",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B2_P3_T2",
+      "baseline_status": "FAIL",
+      "reason": "Alignment: right; Indent=0; cần left/2",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B2_P3_T3",
+      "baseline_status": "FAIL",
+      "reason": "Table Style: TableStyleMedium17; cần TableStyleMedium3; Banded Rows: 0",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B2_P3_T4",
+      "baseline_status": "FAIL",
+      "reason": "Thuộc tính title: ''; cần 'Product'",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B2_P3_T5",
+      "baseline_status": "REVIEW",
+      "reason": "Không định vị duy nhất biểu đồ trên Sales Data.",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B2_P4_T1",
+      "baseline_status": "FAIL",
+      "reason": "Bộ lọc Vacation.Country: []; cần đúng Italy",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B2_P4_T2",
+      "baseline_status": "FAIL",
+      "reason": "Không tìm thấy biểu đồ cần tạo/đổi trên Rates",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B2_P4_T3",
+      "baseline_status": "REVIEW",
+      "reason": "Không tìm thấy duy nhất cột ID trong Excel Table.",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B2_P4_T4",
+      "baseline_status": "REVIEW",
+      "reason": "Tệp chưa có độ rộng riêng của một số cột; cần kiểm tra Excel.",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B2_P4_T5",
+      "baseline_status": "FAIL",
+      "reason": "Chưa tạo Excel Table trong vùng A2:B15.",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B2_P5_T1",
+      "baseline_status": "FAIL",
+      "reason": "Đã xóa dữ liệu trong vùng LanHead2=Down!$E$1:$F$3, còn 3 ô có dữ liệu.",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B2_P5_T2",
+      "baseline_status": "FAIL",
+      "reason": "Chiều cao hàng [27]: [18.75]; cần 70",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B2_P5_T3",
+      "baseline_status": "FAIL",
+      "reason": "Cell Style Down!A27: ['Normal']",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B2_P5_T4",
+      "baseline_status": "FAIL",
+      "reason": "Chưa tạo Excel Table trong vùng A3:B23.",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B2_P5_T5",
+      "baseline_status": "FAIL",
+      "reason": "Footer=; View=normal; cần Left date / Normal",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B2_P6_T1",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nTại trang tính \"Rent Revenue\", gộp các hàng từ 2 đến",
+      "has_rule": false,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B2_P6_T2",
+      "baseline_status": "FAIL",
+      "reason": "Chiều cao hàng [1, 2]: [18.0, None]; cần 32",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B2_P6_T3",
+      "baseline_status": "FAIL",
+      "reason": "Chưa đổi tên Overview thành Local Market Sales.",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B2_P6_T4",
+      "baseline_status": "FAIL",
+      "reason": "Chưa gắn hyperlink tại Local Market!A1.",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B2_P6_T5",
+      "baseline_status": "FAIL",
+      "reason": "Fit to one page: (None, None, None); cần (1,1,1)",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B3_P1_T1",
+      "baseline_status": "FAIL",
+      "reason": "Dữ liệu TechGadgets.txt: 9 dòng; worksheet ứng viên [].",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B3_P1_T2",
+      "baseline_status": "FAIL",
+      "reason": "Hyperlink Auto Parts Inventory!C25 đã xóa; nội dung ô giữ nguyên.",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B3_P1_T3",
+      "baseline_status": "FAIL",
+      "reason": "Conditional Formatting của cột D đã được xóa",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B3_P1_T4",
+      "baseline_status": "FAIL",
+      "reason": "Chưa tạo Excel Table trong vùng A3:F13.",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B3_P1_T5",
+      "baseline_status": "FAIL",
+      "reason": "Chart Style: ['102', '2']; cần 9",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B3_P2_T1",
+      "baseline_status": "FAIL",
+      "reason": "Page Layout và ngắt trang sau hàng 20",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B3_P2_T2",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nSử dụng tính năng có sẵn của Excel để sao chép toàn ",
+      "has_rule": false,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B3_P2_T3",
+      "baseline_status": "FAIL",
+      "reason": "Không có công thức tại Income!A28",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B3_P2_T4",
+      "baseline_status": "FAIL",
+      "reason": "Số series 3 → 3; cần Total Revenue",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B3_P2_T5",
+      "baseline_status": "REVIEW",
+      "reason": "Không tìm thấy duy nhất Table được lọc.",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B3_P3_T1",
+      "baseline_status": "FAIL",
+      "reason": "Sparkline mẫu: 1; hiện tại 1.",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B3_P3_T2",
+      "baseline_status": "FAIL",
+      "reason": "Total Row: False; hàm: ['', '', '', '', '', '', '', '', '', 'sum']",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B3_P3_T3",
+      "baseline_status": "FAIL",
+      "reason": "IF at Working Hours!H4: ; expected IF(J4>40,\"YES\",\"NO\")",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B3_P3_T4",
+      "baseline_status": "FAIL",
+      "reason": "UPPER at Working Hours!I4: ; expected UPPER(A4)",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B3_P3_T5",
+      "baseline_status": "FAIL",
+      "reason": "Không tìm thấy biểu đồ cần tạo/đổi trên Working Hours",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B3_P4_T1",
+      "baseline_status": "FAIL",
+      "reason": "A1 gốc=Used Office Equipment Catalogue, B1 mới=None, A1 mới=Used Office Equipment Catalogue",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B3_P4_T2",
+      "baseline_status": "FAIL",
+      "reason": "Chưa Split worksheet.",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B3_P4_T3",
+      "baseline_status": "FAIL",
+      "reason": "Chưa cố định hàng.",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B3_P4_T4",
+      "baseline_status": "FAIL",
+      "reason": "Tô xen kẽ hàng trong bảng: 0",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B3_P4_T5",
+      "baseline_status": "FAIL",
+      "reason": "Đã kiểm tra 15 ô công thức LEFT; ô thiếu/sai: ['B4', 'B5', 'B6', 'B7']",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B3_P5_T1",
+      "baseline_status": "FAIL",
+      "reason": "Table Style: TableStyleMedium23; cần TableStyleLight17; Banded Rows: 1",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B3_P5_T2",
+      "baseline_status": "FAIL",
+      "reason": "Number Format IDs: [43, 43, 43, 43, 43, 43] → ['_(* #,##0.00_);_(* \\\\(#,##0.00\\\\);_(* \"-\"??_);_(@_)', '_(* #,##0.00_);_(* \\\\(#,##0.00\\\\);_(* \"-\"??_);_(@_)', '_(* #,##0.00_);_(* \\\\(",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B3_P5_T3",
+      "baseline_status": "FAIL",
+      "reason": "Cột Result: có 5 công thức chưa đạt / thiếu nguồn; ví dụ ['F10', 'F11', 'F12', 'F13', 'F14']",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B3_P5_T4",
+      "baseline_status": "FAIL",
+      "reason": "Sparkline E16 từ E10:E14; observed []",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B3_P6_T1",
+      "baseline_status": "FAIL",
+      "reason": "Ẩn các hàng [2, 3, 4]: [False, False, False]",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B3_P6_T2",
+      "baseline_status": "REVIEW",
+      "reason": "Không định vị chắc chắn dữ liệu sau cột J ở đề gốc.",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B3_P6_T3",
+      "baseline_status": "REVIEW",
+      "reason": "Không xác định duy nhất bảng công thức theo cột FullName",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B3_P6_T4",
+      "baseline_status": "FAIL",
+      "reason": "Vùng in của Event: ; cần $1:$3",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B3_P7_T1",
+      "baseline_status": "FAIL",
+      "reason": "Tô xen kẽ hàng trong bảng: 0",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B3_P7_T2",
+      "baseline_status": "REVIEW",
+      "reason": "Task này chưa có phép kiểm tra tự động đã được nghiệm thu; xem Gợi ý và kết quả mong đợi, lưu tài liệu cho giảng viên xác nhận.\nTại trang tính Income, sắp xếp bảng theo cột Menu It",
+      "has_rule": false,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B3_P7_T3",
+      "baseline_status": "FAIL",
+      "reason": "Food Stock!G1: công thức ; cần AVERAGE trên toàn bộ Cost (C2:C49).",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B3_P7_T4",
+      "baseline_status": "FAIL",
+      "reason": "Food Stock!G2: công thức ; cần MIN trên toàn bộ Cost (C2:C49).",
+      "has_rule": true,
+      "subject": "Excel"
+    },
+    {
+      "id": "X365_B3_P7_T5",
+      "baseline_status": "FAIL",
+      "reason": "Remove Duplicates Food Item: 48 → 48 bản ghi; cần 38.",
+      "has_rule": true,
+      "subject": "Excel"
+    }
+  ]
+}

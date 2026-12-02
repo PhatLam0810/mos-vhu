@@ -1,0 +1,107 @@
+{
+  "version": "V14.2 QA",
+  "generated_date": "2026-12-02",
+  "scope": {
+    "subjects": [
+      "Word 365",
+      "Excel 365"
+    ],
+    "projects": 38,
+    "tasks": 188,
+    "ppt_visible": false
+  },
+  "screenshot_evidence_tasks": 24,
+  "new_rubric_count": 24,
+  "previous_v14_1_rubrics": 164,
+  "original_source_files_preserved": 49,
+  "baseline_result": {
+    "FAIL": 166,
+    "REVIEW": 22
+  },
+  "baseline_false_pass": 0,
+  "baseline_errors": 0,
+  "synthetic_positive_verified": 7,
+  "synthetic_negative_verified_not_pass": 4,
+  "synthetic_fixture_cases": [
+    {
+      "task": "W365_B1_P1_T4",
+      "file": "best_sellers_correct.docx",
+      "expected": "PASS",
+      "actual": "PASS",
+      "ok": true
+    },
+    {
+      "task": "W365_B1_P1_T4",
+      "file": "best_sellers_wrong.docx",
+      "expected": "NOT_PASS",
+      "actual": "FAIL",
+      "ok": true
+    },
+    {
+      "task": "X365_B1_P4_T6",
+      "file": "color_palette2_correct.xlsx",
+      "expected": "PASS",
+      "actual": "PASS",
+      "ok": true
+    },
+    {
+      "task": "X365_B1_P4_T6",
+      "file": "color_palette_wrong.xlsx",
+      "expected": "NOT_PASS",
+      "actual": "REVIEW",
+      "ok": true
+    },
+    {
+      "task": "X365_B2_P6_T1",
+      "file": "downtown_correct.xlsx",
+      "expected": "PASS",
+      "actual": "PASS",
+      "ok": true
+    },
+    {
+      "task": "X365_B2_P6_T1",
+      "file": "downtown_incomplete.xlsx",
+      "expected": "NOT_PASS",
+      "actual": "REVIEW",
+      "ok": true
+    },
+    {
+      "task": "W365_B3_P1_T5",
+      "file": "delete_third_section_correct.docx",
+      "expected": "PASS",
+      "actual": "PASS",
+      "ok": true
+    },
+    {
+      "task": "W365_B3_P3_T3",
+      "file": "move_tree_picture_correct.docx",
+      "expected": "PASS",
+      "actual": "PASS",
+      "ok": true
+    },
+    {
+      "task": "W365_B2_P5_T2",
+      "file": "format_painter_correct.docx",
+      "expected": "PASS",
+      "actual": "PASS",
+      "ok": true
+    },
+    {
+      "task": "W365_B1_P6_T4",
+      "file": "scroll_horizontal_correct.docx",
+      "expected": "PASS",
+      "actual": "PASS",
+      "ok": true
+    },
+    {
+      "task": "W365_B1_P6_T4",
+      "file": "scroll_no_wrap_wrong.docx",
+      "expected": "NOT_PASS",
+      "actual": "REVIEW",
+      "ok": true
+    }
+  ],
+  "real_microsoft_office365_windows_verification": 0,
+  "production_scoring_approved": false,
+  "warning": "Screenshots show instructor operations but do not supply verified DOCX/XLSX answer files; named Office presets must be validated in Office 365, and external-instructor answers must not be trusted unsigned."
+}

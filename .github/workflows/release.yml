@@ -1,0 +1,66 @@
+# Gan tag dang vX.Y.Z va push -> build bo cai Windows -> phat hanh len repo
+# cong khai mos-vhu-releases. Moi may dang dung app se tu cap nhat khi mo lai.
+name: Release
+
+on:
+  push:
+    tags: ['v*.*.*']
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Ghi so phien ban tu tag
+        shell: pwsh
+        run: |
+          $v = '${{ github.ref_name }}'.TrimStart('v')
+          if ($v -notmatch '^\d+\.\d+\.\d+$') { throw "Tag phai dang vX.Y.Z, nhan: $v" }
+          "VERSION = '$v'" | Set-Content -Encoding utf8 moslab/version.py
+          "APP_VERSION=$v" >> $env:GITHUB_ENV
+
+      - name: Cai thu vien
+        run: python -m pip install -r requirements.txt "pyinstaller>=6.6"
+
+      - name: Build app (PyInstaller, dang thu muc)
+        run: >
+          python -m PyInstaller --noconfirm --clean --onedir --windowed
+          --name MOS_TTTH_VHU --icon assets\mos_vhu.ico
+          --add-data "moslab\catalog.json;moslab"
+          --add-data "sources;sources" --add-data "support;support"
+          --add-data "assets;assets" --add-data "auth_config.json;private"
+          --hidden-import win32timezone
+          --collect-submodules win32com --collect-submodules win32comext
+          run.py
+
+      - name: Build bo cai (Inno Setup)
+        shell: pwsh
+        run: |
+          if (-not (Test-Path "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe")) { choco install innosetup -y --no-progress }
+          & "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe" "/DMyAppVersion=$env:APP_VERSION" build\installer.iss
+          if ($LASTEXITCODE) { throw 'ISCC failed' }
+
+      - name: Tao latest.json
+        shell: pwsh
+        run: |
+          $sha = (Get-FileHash dist\MOS_VHU_Setup.exe -Algorithm SHA256).Hash.ToLower()
+          $url = "https://github.com/PhatLam0810/mos-vhu-releases/releases/download/${{ github.ref_name }}/MOS_VHU_Setup.exe"
+          @{ version = $env:APP_VERSION; url = $url; sha256 = $sha } | ConvertTo-Json | Set-Content -Encoding utf8 dist\latest.json
+          Get-Content dist\latest.json
+
+      - name: Phat hanh len repo cong khai
+        uses: softprops/action-gh-release@v2
+        with:
+          repository: PhatLam0810/mos-vhu-releases
+          token: ${{ secrets.RELEASES_TOKEN }}
+          tag_name: ${{ github.ref_name }}
+          name: MOS VHU ${{ github.ref_name }}
+          make_latest: true
+          files: |
+            dist/MOS_VHU_Setup.exe
+            dist/latest.json

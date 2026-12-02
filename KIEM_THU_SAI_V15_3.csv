@@ -1,0 +1,12 @@
+﻿Task ID,Tình huống sai mô phỏng,Kết quả,Chi tiết
+W365_B1_P1_T1,Tắt Different First Page,FAIL,Chưa bật Different First Page.
+W365_B3_P5_T6,Tắt Different First Page,FAIL,Kiểm tra mẫu Facet (Even Page) và trang đầu không Header; không ép bật Different Odd & Even Pages nếu Word lưu mẫu ở Header mặc định.
+W365_B1_P4_T1,Khôi phục Style Set đề gốc,FAIL,Đối chiếu Lines (Stylish): 0/93 thuộc tính định dạng khớp mẫu Word thực tế.
+W365_B2_P7_T1,Khôi phục Style Set đề gốc,FAIL,Đối chiếu Centered: 0/84 thuộc tính định dạng khớp mẫu Word thực tế.
+W365_B3_P1_T1,Khôi phục Style Set đề gốc,FAIL,Đối chiếu Lines (Simple): 0/142 thuộc tính định dạng khớp mẫu Word thực tế.
+W365_B3_P3_T4,Đổi camera khác,FAIL,"Kiểm tra đúng ảnh và bộ hiệu ứng Relaxed Perspective, White (viền, bóng, phối cảnh 3D)."
+W365_B3_P5_T5,Sai Document Title,FAIL,"Kiểm tra bố cục Banded, Document Title, Company Name và đã xóa Company address."
+W365_B3_P5_T5,Đổi màu đặc trưng của Banded,FAIL,"Kiểm tra bố cục Banded, Document Title, Company Name và đã xóa Company address."
+X365_B2_P4_T3,LEFT chỉ lấy 2 ký tự,FAIL,Vacation: 4/5 công thức đúng ở E26:E30 (LEFT hoặc MID tương đương).
+X365_B2_P4_T3,"Nhập kết quả tĩnh, không dùng hàm",FAIL,Vacation: 4/5 công thức đúng ở E26:E30 (LEFT hoặc MID tương đương).
+X365_B2_P4_T3,Công thức shared cố định sai hàng,FAIL,Vacation: 2/5 công thức đúng ở E26:E30 (LEFT hoặc MID tương đương).

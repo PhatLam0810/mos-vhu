@@ -1,0 +1,91 @@
+{
+  "synthetic_cases": 14,
+  "passes": 14,
+  "cases": [
+    {
+      "id": "W365_B3_P1_T7",
+      "baseline": "FAIL",
+      "correct": "PASS",
+      "note": "Thuộc tính title: 'Taco cart'; cần 'Taco cart'"
+    },
+    {
+      "id": "W365_B2_P5_T1",
+      "baseline": "FAIL",
+      "correct": "PASS",
+      "note": "Thuộc tính category: 'Dinosaurs'; cần 'Dinosaurs'"
+    },
+    {
+      "id": "X365_B2_P3_T4",
+      "baseline": "FAIL",
+      "correct": "PASS",
+      "note": "Thuộc tính title: 'Product'; cần 'Product'"
+    },
+    {
+      "id": "W365_B1_P2_T1",
+      "baseline": "FAIL",
+      "correct": "PASS",
+      "note": "Lề trang cần {'top': 1.2, 'bottom': 1.2, 'left': 0.7, 'right': 0.7} inch; quan sát [{'top': 1.2, 'bottom': 1.2, 'left': "
+    },
+    {
+      "id": "W365_B3_P1_T2",
+      "baseline": "FAIL",
+      "correct": "PASS",
+      "note": "Tô sáng tangy BBQ drizzle: {'green'}"
+    },
+    {
+      "id": "X365_B1_P1_T2",
+      "baseline": "REVIEW",
+      "correct": "PASS",
+      "note": "Cột 2–7 có độ rộng [12.0, 12.0, 12.0, 12.0, 12.0, 12.0]; cần 12"
+    },
+    {
+      "id": "X365_B2_P4_T4",
+      "baseline": "REVIEW",
+      "correct": "PASS",
+      "note": "Cột 3–6 có độ rộng [13.0, 13.0, 13.0, 13.0]; cần 13"
+    },
+    {
+      "id": "X365_B1_P4_T1",
+      "baseline": "FAIL",
+      "correct": "PASS",
+      "note": "Freeze Panes: ySplit=2.0; state=frozen; cần 2 hàng"
+    },
+    {
+      "id": "X365_B3_P4_T3",
+      "baseline": "FAIL",
+      "correct": "PASS",
+      "note": "Freeze Panes: ySplit=3.0; state=frozen; cần 3 hàng"
+    },
+    {
+      "id": "X365_B3_P6_T1",
+      "baseline": "FAIL",
+      "correct": "PASS",
+      "note": "Ẩn các hàng [2, 3, 4]: [True, True, True]"
+    },
+    {
+      "id": "X365_B3_P3_T3",
+      "baseline": "FAIL",
+      "correct": "PASS",
+      "note": "IF at Working Hours!H4: IF(J4>40,\"YES\",\"NO\"); expected IF(J4>40,\"YES\",\"NO\")"
+    },
+    {
+      "id": "X365_B3_P3_T4",
+      "baseline": "FAIL",
+      "correct": "PASS",
+      "note": "UPPER at Working Hours!I4: UPPER(A4); expected UPPER(A4)"
+    },
+    {
+      "id": "X365_B3_P7_T3",
+      "baseline": "FAIL",
+      "correct": "PASS",
+      "note": "Food Stock!G1: công thức AVERAGE(C2:C49); cần AVERAGE trên toàn bộ Cost (C2:C49)."
+    },
+    {
+      "id": "X365_B3_P7_T4",
+      "baseline": "FAIL",
+      "correct": "PASS",
+      "note": "Food Stock!G2: công thức MIN(C2:C49); cần MIN trên toàn bộ Cost (C2:C49)."
+    }
+  ],
+  "caveat": "Synthetic XML fixture edits only; NOT Microsoft Office 365 Windows tests"
+}

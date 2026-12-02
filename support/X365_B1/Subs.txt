@@ -1,0 +1,9 @@
+Name	First Name	Subject	Preferred Contact
+Sarah	Johnson	Photography	sarah.johnson@artschool.net
+Michael	Davis	Sculpture	213-555-0145
+Emily	Wilson	Painting/Drawing	emily@creativeschool.net
+David	Brown	Graphic Design	david.brown@designschool.net
+Jessica	Miller	Painting/Drawing	213-555-0189
+Christopher	Taylor	Studio Art	christopher@artschool.net
+Amanda	Anderson	Architecture	213-555-0156
+Ryan	Thomas	Photography	ryan.thomas@visualarts.net
